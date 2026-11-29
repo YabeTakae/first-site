@@ -537,7 +537,7 @@ dl {
 
 /* ===== オンラインショップへの誘導 ===== */
 .shop-cta {
-  background: var(--color-primary-dark);
+  background: #18241b;  /* ヒーローのオーバーレイと同じ色 */
   color: #fff;
 }
 
