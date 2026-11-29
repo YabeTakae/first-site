@@ -176,8 +176,9 @@ dl {
 }
 
 .site-nav .nav-cta:hover {
-  background: var(--color-primary-dark);
-  color: #fff;
+  border-color: var(--color-accent);
+  background: var(--color-accent);  /* オンラインショップの帯のボタンと同じゴールド */
+  color: #1c2a20;
 }
 
 .nav-toggle,
@@ -537,7 +538,7 @@ dl {
 
 /* ===== オンラインショップへの誘導 ===== */
 .shop-cta {
-  background: var(--color-primary-dark);
+  background: #1c2a20;  /* フッターと同じ色 */
   color: #fff;
 }
 
